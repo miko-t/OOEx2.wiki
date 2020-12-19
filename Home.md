@@ -1,6 +1,10 @@
-# Welcome to the OOEx2 wiki!
+# Directed Weighted Graph - And the Pokemon game
+### Project Overview
 
-in this wiki you can find how to use and run this project,
-and some insight about what it is.
+- This project was built as part of the OOP Course of the Computer Science Department at Ariel University.
 
-this project has two parts.
+- This project is a Two part project, one is implementing directed weighted graph
+
+- Part 2 : is implemantion UI and Agent logic solving a Pokemon game, where an agent must collect pokemons n a graph, while doing it as fastest and with minimum moves.
+
+- **Project contributors**: Michael trushkin
