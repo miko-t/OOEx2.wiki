@@ -7,3 +7,4 @@
 > ### Pokemons - part 2
 >> * [overview and location](https://github.com/miko-t/OOEx2/wiki/Part-2---overview)
 >> * [explanation ](https://github.com/miko-t/OOEx2/wiki/Part-2---explanation)
+>> * [how to use](https://github.com/miko-t/OOEx2/wiki/part-2---how-to-use)
