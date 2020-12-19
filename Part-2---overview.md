@@ -23,4 +23,4 @@
 ![Image of graph ds methods](https://github.com/miko-t/OOEx2/blob/main/res/Part2_Game.png?raw=true)
 ### Utilities
 ![Image of graph ds methods](https://github.com/miko-t/OOEx2/blob/main/res/Part2_Utilities.png?raw=true)
-### Note : utilites are just dependencies of server and are not USED
+### Note : utils are just dependencies of server and are not USED
